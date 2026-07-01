@@ -1,4 +1,4 @@
-# cursor-setup-challenge
+# cursor-setup-challenge V2
 
 ## Tools Installed
 - Cursor IDE
