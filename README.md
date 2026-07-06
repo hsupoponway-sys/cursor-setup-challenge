@@ -1,4 +1,4 @@
-# cursor-setup-challenge V2
+# cursor-saas-research-workflow
 
 ## Tools Installed
 - Cursor IDE
